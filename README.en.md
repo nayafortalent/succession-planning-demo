@@ -57,6 +57,7 @@ To start over, click **DEMO ↺** under the logo.
 
 - Everything runs inside the browser; the tool sends nothing to the internet.
 - Your changes are saved in the browser where you made them. They will not appear on another computer.
+- You can open the prototype in several tabs: marks from all of them are kept, and the tool tells you when another tab has new ones.
 - "Upload" accepts your own Excel file. Please do not add files with real employee data to this repository.
 
 ## Repository contents
