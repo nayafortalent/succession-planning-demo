@@ -33,7 +33,7 @@ The sheet has three parts.
 | Performance rating, Career marker, Retention risk | Rating, career marker, risk of leaving |
 | Education, Company work experience, Work experience (outside Company) | Education and experience |
 | Key skills & achievements, Company wide visibility & Impact | Skills, achievements, company-wide contribution |
-| LBs, MEI, eNPS | Leadership competencies and manager metrics |
+| Leadership competencies, MEI, eNPS | Leadership competencies and manager metrics |
 | READY / PREPARES Successor to # of positions | How many positions the person is a successor for |
 
 **3. Links — at the intersection.** If a person is a successor for a position, the cell where their row meets the position's column holds a record:
@@ -51,4 +51,8 @@ The manager's comment is stored as a note on that cell.
 
 ## Sheet `Подборки` (Collections)
 
-Optional. The tool creates it on saving so that collections can be restored on the next upload.
+Optional: ready-made collections of candidates. If the data file has this sheet, the collections appear on the Candidates tab.
+
+## Result file
+
+The "Save to file" button creates a separate Excel file, the validation outcome for your HRD. It cannot be loaded back into the tool: your marks and collections are kept in the browser.
