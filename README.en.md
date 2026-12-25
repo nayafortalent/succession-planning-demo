@@ -51,21 +51,21 @@ To start over, click **DEMO ↺** under the logo.
 ## Documentation
 
 - [User guide](docs/guide.en.md) — tabs, statuses, how the metrics are counted
-- [Data file format](docs/data-format.en.md) — the structure of the Excel file the tool loads
+- [Data file format](docs/data-format.en.md) — the structure of the table behind the prototype
 
 ## Where the data lives
 
 - Everything runs inside the browser; the tool sends nothing to the internet.
 - Your changes are saved in the browser where you made them. They will not appear on another computer.
 - You can open the prototype in several tabs: marks from all of them are kept, and the tool tells you when another tab has new ones.
-- "Upload" accepts your own Excel file. Please do not add files with real employee data to this repository.
+- The prototype works only with its built-in fictional data; you cannot upload your own file.
 
 ## Repository contents
 
 | File | What it is |
 |---|---|
 | `index.html` | The prototype itself, a single file |
-| `data/demo-data.xlsx` | Fictional data in the upload format |
+| `data/demo-data.xlsx` | The same fictional data in Excel |
 | `docs/` | Guide, data format, images |
 | `THIRD-PARTY-NOTICES.md` | Third-party libraries inside the prototype and their licences |
 
