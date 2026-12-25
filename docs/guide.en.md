@@ -21,9 +21,9 @@ How well positions are covered by successors. Click a tile, a figure or a table 
 | Prepares Succession coverage | The same for Prepares successors: the future pipeline | — |
 | Avg Ready successors per position | Average number of Ready successors for positions that have them | 2 or more |
 
-The figures come from the loaded file. To include your own decisions, click "Update from validation".
+The figures come from the original data. To include your own decisions, click "Update from validation".
 
-**Why Metrics shows 29 of 44 positions while Validation and OrgChart show 27.** Metrics counts every Ready successor in the file; Validation and OrgChart count only the confirmed ones.
+**Why Metrics shows 29 of 44 positions while Validation and OrgChart show 27.** Metrics counts every Ready successor in the original data; Validation and OrgChart count only the confirmed ones.
 
 ## OrgChart
 

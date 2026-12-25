@@ -2,9 +2,7 @@
 
 # Data file format
 
-The prototype opens with data already loaded. To try it with other data, use [`data/demo-data.xlsx`](../data/demo-data.xlsx) as a template, replace the values and load the file with the "Upload" button. Keep the header names and their order. The sample file is in Russian.
-
-> Please do not publish files containing data about real people.
+This table is already built into the prototype. You can view it in Excel: [`data/demo-data.xlsx`](../data/demo-data.xlsx), in Russian. You cannot upload your own file to the prototype.
 
 ## Sheet `Successors_All`
 
@@ -51,8 +49,8 @@ The manager's comment is stored as a note on that cell.
 
 ## Sheet `Подборки` (Collections)
 
-Optional: ready-made collections of candidates. If the data file has this sheet, the collections appear on the Candidates tab.
+Ready-made collections of candidates, shown on the Candidates tab.
 
 ## Result file
 
-The "Save to file" button creates a separate Excel file, the validation outcome for your HRD. It cannot be loaded back into the tool: your marks and collections are kept in the browser.
+The "Save to file" button creates a separate Excel file, the validation outcome for your HRD. Your marks and collections are kept in the browser.
